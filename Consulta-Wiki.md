@@ -1,0 +1,5 @@
+# Clases, constructores y Objetos en Lenguaje de programación Python
+
+## Objetos
+Cada objeto en Python tiene su propia identidad y un valor, esta identidad de no tiende a cambiar una vez creado este objeto , por lo tanto el tipo de un objeto también es inmutable.
+El tipo de objeto determina las operaciones que admite un objeto y también define los valores posibles para los objetos de  ese tipo. La función Type() devuelve el tipo de un objeto - El valor de algunos objetos puede cambiar. Se dice que los objetos cuyo valor puede cambiar son mutables; los objetos cuyo valor no se puede cambiar una vez se crean se llaman inmutable , un objeto contenedor inmutable que contiene una referencia a un objeto mutable puede cambiar cuando cambia de valor de de de este ultimo ; sin embargo , el contenedor todavía se considera inmutable.
