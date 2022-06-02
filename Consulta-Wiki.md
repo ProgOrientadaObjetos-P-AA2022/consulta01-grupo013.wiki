@@ -1,5 +1,9 @@
 # Clases, constructores y Objetos en Lenguaje de programación Python
-
+## Clases
+Las Clases en Lenguaje de programación Python se de nominan o definen con la palabra reservada "class" + el nombre de la clase a crear por ejemplo: "class NombreClase():".
+De esta manera obtenemos la clase en la cual podemos agregar propiedades de la misma
+como definir variables con la sintaxis que usa Python, Podremos definir definir Funciones Con la Palabra reservada "def" mas el nombre de la clase y el argumento "self" el self funciona como "this" en otros lenguajes de programación para que el método pueda ser inicializado o llamado  desde otras clases.
 ## Objetos
 Cada objeto en Python tiene su propia identidad y un valor, esta identidad de no tiende a cambiar una vez creado este objeto , por lo tanto el tipo de un objeto también es inmutable.
-El tipo de objeto determina las operaciones que admite un objeto y también define los valores posibles para los objetos de  ese tipo. La función Type() devuelve el tipo de un objeto - El valor de algunos objetos puede cambiar. Se dice que los objetos cuyo valor puede cambiar son mutables; los objetos cuyo valor no se puede cambiar una vez se crean se llaman inmutable , un objeto contenedor inmutable que contiene una referencia a un objeto mutable puede cambiar cuando cambia de valor de de de este ultimo ; sin embargo , el contenedor todavía se considera inmutable.
+El tipo de objeto determina las operaciones que admite un objeto y también define los valores posibles para los objetos de  ese tipo. La función Type() devuelve el tipo de un objeto - El valor de algunos objetos puede cambiar.
+Los objetos son llamados o creados en el método main asignando una variable de tipo objeto de la siguiente forma:  "h = Objeto Creado()" de tal manera con la variable ya se pueda acceder a demás métodos de la clase con 
