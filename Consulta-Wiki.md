@@ -6,4 +6,6 @@ como definir variables con la sintaxis que usa Python, Podremos definir definir 
 ## Objetos
 Cada objeto en Python tiene su propia identidad y un valor, esta identidad de no tiende a cambiar una vez creado este objeto , por lo tanto el tipo de un objeto también es inmutable.
 El tipo de objeto determina las operaciones que admite un objeto y también define los valores posibles para los objetos de  ese tipo. La función Type() devuelve el tipo de un objeto - El valor de algunos objetos puede cambiar.
-Los objetos son llamados o creados en el método main asignando una variable de tipo objeto de la siguiente forma:  "h = Objeto Creado()" de tal manera con la variable ya se pueda acceder a demás métodos de la clase con 
+Los objetos son llamados o creados en el método main asignando una variable de tipo objeto de la siguiente forma:  "h = Objeto Creado()" de tal manera con la variable ya se pueda acceder a demás métodos de la clase.
+
+ ![](https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Python%20Poo.png)
