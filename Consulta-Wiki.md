@@ -27,3 +27,14 @@ El método __init__() es un método que funciona como constructor en otros lengu
 ### Esquema De los elementos importantes a la hora de trabajar con objetos
 
  ![](https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Python%20Poo.png)
+
+
+Bibliografía
+- COVANTEC. (2 de Junio de 2022). Programacion en Python - nivel basico. Obtenido de Convantec.com: https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion9/poo.html
+
+- Gómez, J. J. (6 de Junio de 2022). Programacion orientada a Objetos (POO) en Python. Obtenido de J2LOGO: https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/
+
+- Guagliano, C. (2019). Programacion en Python ||: Programacion orientada a objetos. Argentina: RedUsers.
+
+- parzibyte. (30 de Junio de 2019). Clases y contructores en Python: programacion orientada a objetos. Obtenido de ParziBytes Blog: https://parzibyte.me/blog/2019/06/30/clases-constructores-python-poo/#Definicion_de_una_clase_en_Python
+
