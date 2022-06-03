@@ -25,9 +25,10 @@ Los objetos son llamados o creados en el método main asignando una variable de 
 
 ## CONSTRUCTORES
 En Python tenemos el método init, el cual actúa como un constructor de una clase.
-El método __init__() es un método que funciona como constructor en otros lenguajes de programación que se ejecuta en el momento de instanciar un objeto. El argumento que va en esta función serian los parámetros para instanciar un objeto de una forma correcta
+El método __init__() es un método que funciona como constructor en otros lenguajes de programación que se ejecuta en el momento de instanciar un objeto. El argumento que va en esta función serian los parámetros para instanciar un objeto de una forma correcta.
+![](https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Constructor.png)
 
-### Esquema De los elementos importantes a la hora de trabajar con objetos
+### Esquema De los elementos importantes a la hora de trabajar con objetos.
 
  ![](https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Python%20Poo.png)
 
