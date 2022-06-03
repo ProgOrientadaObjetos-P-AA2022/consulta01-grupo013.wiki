@@ -40,5 +40,5 @@ El método __init__() es un método que funciona como constructor en otros lengu
 
 - Guagliano, C. (2019). Programacion en Python ||: Programacion orientada a objetos. Argentina: RedUsers.
 
-- parzibyte. (30 de Junio de 2019). Clases y contructores en Python: programacion orientada a objetos. Obtenido de ParziBytes Blog: https://parzibyte.me/blog/2019/06/30/clases-constructores-python-poo/#Definicion_de_una_clase_en_Python
+- parzibyte. (30 de Junio de 2019). Clases y contructores en Python: programacion orientada a objetos. Obtenido de ParziBytes Blog: https://parzibyte.me/blog/2019/06/30/clases-constructores-python-poo/#Definicion_de_una_clase_en_Python.
 
