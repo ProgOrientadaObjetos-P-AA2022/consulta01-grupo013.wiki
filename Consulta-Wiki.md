@@ -28,7 +28,7 @@ En Python tenemos el método init, el cual actúa como un constructor de una cla
 El método __init__() es un método que funciona como constructor en otros lenguajes de programación que se ejecuta en el momento de instanciar un objeto. El argumento que va en esta función serian los parámetros para instanciar un objeto de una forma correcta.
 ![](https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Constructor.png)
 
-### Esquema De los elementos importantes a la hora de trabajar con objetos.
+### Esquema de elementos importantes a la hora de trabajar con objetos en Python.
 
  ![](https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Python%20Poo.png)
 
