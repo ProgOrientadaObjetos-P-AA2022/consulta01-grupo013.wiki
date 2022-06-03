@@ -10,6 +10,7 @@ Las Clases en Lenguaje de programación Python se de nominan o definen con la pa
 De esta manera obtenemos la clase en la cual podemos agregar propiedades de la misma
 como definir variables con la sintaxis que usa Python, Podremos definir definir Funciones Con la Palabra reservada "def" mas el nombre de la clase y el argumento "self" el self funciona como "this" en otros lenguajes de programación para que el método pueda ser inicializado o llamado  desde otras clases.
 
+https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Funciones%20o%20metodos.png
 ***
 
 ## OBJETOS
