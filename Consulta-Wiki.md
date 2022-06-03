@@ -3,6 +3,8 @@
 ## CLASES
 Las Clases son como los "moldes de los objetos de tal manera, una clase definira todo aquello que un objeto debe ser,conocer y realizar, pero este no podra inicializarlo o ejecutarlo por si mismo.
 
+![](https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Clase.png)
+
 Las Clases en Lenguaje de programación Python se de nominan o definen con la palabra reservada "class" + el nombre de la clase a crear por ejemplo: "class NombreClase():".
 
 De esta manera obtenemos la clase en la cual podemos agregar propiedades de la misma
@@ -29,7 +31,7 @@ El método __init__() es un método que funciona como constructor en otros lengu
  ![](https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Python%20Poo.png)
 
 
-Bibliografía
+### Bibliografía
 - COVANTEC. (2 de Junio de 2022). Programacion en Python - nivel basico. Obtenido de Convantec.com: https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion9/poo.html
 
 - Gómez, J. J. (6 de Junio de 2022). Programacion orientada a Objetos (POO) en Python. Obtenido de J2LOGO: https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/
