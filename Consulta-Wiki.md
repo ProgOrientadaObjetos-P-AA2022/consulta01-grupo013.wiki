@@ -3,10 +3,9 @@
 ## CLASES
 Las Clases son como los "moldes de los objetos de tal manera, una clase definira todo aquello que un objeto debe ser,conocer y realizar, pero este no podra inicializarlo o ejecutarlo por si mismo.
 
-![](https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Clase.png)
-
 Las Clases en Lenguaje de programación Python se de nominan o definen con la palabra reservada "class" + el nombre de la clase a crear por ejemplo: "class NombreClase():".
 
+![](https://github.com/ProgOrientadaObjetos-P-AA2022/consulta01-grupo013/blob/main/Clase.png)
 De esta manera obtenemos la clase en la cual podemos agregar propiedades de la misma
 como definir variables con la sintaxis que usa Python, Podremos definir definir Funciones Con la Palabra reservada "def" mas el nombre de la clase y el argumento "self" el self funciona como "this" en otros lenguajes de programación para que el método pueda ser inicializado o llamado  desde otras clases.
 
